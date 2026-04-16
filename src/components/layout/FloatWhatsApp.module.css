@@ -1,0 +1,30 @@
+.floatBtn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 4rem;
+  height: 4rem;
+  background-color: var(--color-whatsapp);
+  color: white;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-lg);
+  z-index: 100;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.floatBtn:hover {
+  transform: scale(1.1);
+  background-color: #20BA56;
+}
+
+@media (max-width: 768px) {
+  .floatBtn {
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+}

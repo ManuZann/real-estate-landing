@@ -1,0 +1,75 @@
+.section {
+  padding: var(--spacing-24) 0;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-16);
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  color: var(--color-surface);
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--spacing-6);
+}
+
+.description {
+  font-size: 1.125rem;
+  color: #CBD5E1; /* Slate 300 to better contrast against primary dark */
+  margin-bottom: var(--spacing-8);
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-4);
+  flex-wrap: wrap;
+}
+
+.btnGhost {
+  color: var(--color-surface);
+  border-color: var(--color-surface);
+}
+
+.btnGhost:hover {
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.imageWrapper {
+  flex: 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+}

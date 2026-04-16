@@ -1,0 +1,129 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  background-color: transparent;
+  transition: all var(--transition-normal);
+  padding: 1rem 0;
+}
+
+.header.scrolled {
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-header);
+  padding: 0.75rem 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo a {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-surface);
+  letter-spacing: -0.02em;
+  transition: color var(--transition-normal);
+}
+
+.logo span {
+  font-weight: 300;
+  color: var(--color-accent);
+}
+
+.scrolled .logo a {
+  color: var(--color-primary);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navList a {
+  color: var(--color-surface);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  transition: color var(--transition-fast);
+}
+
+.navList a:hover {
+  color: var(--color-accent);
+}
+
+.scrolled .navList a {
+  color: var(--color-text-main);
+}
+
+.scrolled .navList a:hover {
+  color: var(--color-primary);
+}
+
+.mobileToggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--color-surface);
+  cursor: pointer;
+}
+
+.scrolled .mobileToggle {
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .mobileToggle {
+    display: block;
+  }
+
+  .nav {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-surface);
+    flex-direction: column;
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transition-normal);
+  }
+
+  .nav.navOpen {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navList {
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .navList a {
+    color: var(--color-text-main);
+    font-size: 1.125rem;
+  }
+
+  .navActions {
+    width: 100%;
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+  }
+}

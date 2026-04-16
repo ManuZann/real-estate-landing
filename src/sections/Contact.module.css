@@ -1,0 +1,147 @@
+.section {
+  padding: var(--spacing-24) 0;
+  background-color: var(--color-base);
+}
+
+.container {
+  display: flex;
+  gap: var(--spacing-16);
+  align-items: flex-start;
+}
+
+.info {
+  flex: 1;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-4);
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+  margin-bottom: var(--spacing-12);
+  line-height: 1.6;
+}
+
+.contactDetails {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-4);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+}
+
+.contactItem h4 {
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.contactItem p {
+  color: var(--color-text-muted);
+}
+
+.formWrapper {
+  flex: 1;
+  background-color: var(--color-surface);
+  padding: var(--spacing-8);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.formRow {
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.formRow > * {
+  flex: 1;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.formGroup label {
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: var(--color-text-main);
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: var(--color-base);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.1);
+}
+
+.successMessage {
+  text-align: center;
+  padding: var(--spacing-12) 0;
+}
+
+.successMessage h3 {
+  color: var(--color-success);
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-4);
+}
+
+.successMessage p {
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-8);
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .formRow {
+    flex-direction: column;
+  }
+  .formWrapper {
+    padding: var(--spacing-6) var(--spacing-4);
+  }
+}

@@ -1,0 +1,76 @@
+.section {
+  padding: var(--spacing-24) 0;
+  background-color: var(--color-base);
+}
+
+.header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto var(--spacing-16);
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-4);
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--spacing-8);
+}
+
+.card {
+  background-color: var(--color-surface);
+  padding: var(--spacing-8);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.quoteIcon {
+  color: var(--color-accent);
+  opacity: 0.2;
+  margin-bottom: var(--spacing-4);
+}
+
+.content {
+  font-size: 1.0625rem;
+  color: var(--color-text-main);
+  line-height: 1.6;
+  font-style: italic;
+  margin-bottom: var(--spacing-6);
+  min-height: 80px;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--spacing-6);
+}
+
+.image {
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.role {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
